@@ -96,3 +96,7 @@ The build is static: host the contents of `dist/` anywhere, at a domain root or 
 - Work is not saved between page loads.
 - Phones always export at 2x.
 - It needs a recent browser, roughly Safari 17 or Firefox 113 and later.
+
+## License
+
+Released under the [MIT License](LICENSE).
